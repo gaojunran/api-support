@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "api-support",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "api-support-db",
+      "database_id": "20bb5b0c-a4d6-4a38-85b9-ec0e866ce061"
+    }
+  ]
+}
